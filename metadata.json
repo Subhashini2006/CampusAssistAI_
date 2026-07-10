@@ -1,0 +1,6 @@
+{
+  "name": "CampusAssist AI",
+  "description": "The official intelligent virtual helpdesk assistant for EAU. Designed for academic advice, timetable tracking, fee dues, placements, and custom notes study quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
